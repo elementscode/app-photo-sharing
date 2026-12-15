@@ -75,7 +75,7 @@ function onDemoClick(form: SigninForm, account: DemoAccount) {
             <Field label="Email or handle" reserveError={false}>
               <Input name="login"
                      value={form.login}
-                     placeholder="maya@snapgrove.dev"
+                     placeholder="maya@example.com"
                      required={true}
                      attrs={{ autocomplete: "username", autocapitalize: "none", spellcheck: "false" }}/>
             </Field>

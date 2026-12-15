@@ -1,4 +1,4 @@
--- add snapgrove schema
+-- add photo sharing schema
 
 -- Auto-update updatedAt on row changes.
 create or replace function touchUpdatedAt()

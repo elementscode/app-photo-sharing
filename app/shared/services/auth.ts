@@ -20,7 +20,7 @@ export const MIN_PASSWORD = 8;
 /**
  * The seeded accounts, listed on the sign-in page.
  */
-export const DEMO_PASSWORD = "snapgrove";
+export const DEMO_PASSWORD = "demo";
 
 export const DEMO_HANDLES = ["maya", "theo", "priya", "jonas", "lena", "sam", "ada", "kai"];
 

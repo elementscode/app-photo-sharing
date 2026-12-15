@@ -1,17 +1,17 @@
 -- Eight people who all follow each other, fifty photo posts, likes and
--- comments. Every account signs in with the password "snapgrove", and each
+-- comments. Every account signs in with the password "demo", and each
 -- has a few unread notifications from the last day.
 
 insert into users (email, passwordHash, handle, name, bio, avatarSeed, createdAt)
      values
-            ('maya@snapgrove.dev', crypt('snapgrove', genSalt('bf', 10)), 'maya', 'Maya Okafor', 'Chasing ridgelines and early light. Usually somewhere above the treeline.', 'avatar-1', now() - interval '60 days'),
-            ('theo@snapgrove.dev', crypt('snapgrove', genSalt('bf', 10)), 'theo', 'Theo Lindqvist', 'Architect by day. Bridges, towers and long shadows by night.', 'avatar-2', now() - interval '60 days'),
-            ('priya@snapgrove.dev', crypt('snapgrove', genSalt('bf', 10)), 'priya', 'Priya Raman', 'Coffee first. Then photos of coffee. Then more coffee.', 'avatar-3', now() - interval '60 days'),
-            ('jonas@snapgrove.dev', crypt('snapgrove', genSalt('bf', 10)), 'jonas', 'Jonas Weber', 'Salt air, grey water, and lighthouses I haven''t met yet.', 'avatar-4', now() - interval '60 days'),
-            ('lena@snapgrove.dev', crypt('snapgrove', genSalt('bf', 10)), 'lena', 'Lena Park', 'Shooting on old cameras. Collector of records and small objects.', 'avatar-5', now() - interval '60 days'),
-            ('sam@snapgrove.dev', crypt('snapgrove', genSalt('bf', 10)), 'sam', 'Sam Rivera', 'Macro and petals. The garden is bigger when you get closer.', 'avatar-6', now() - interval '60 days'),
-            ('ada@snapgrove.dev', crypt('snapgrove', genSalt('bf', 10)), 'ada', 'Ada Mensah', 'Forty countries and counting. Deserts are my favourite colour.', 'avatar-7', now() - interval '60 days'),
-            ('kai@snapgrove.dev', crypt('snapgrove', genSalt('bf', 10)), 'kai', 'Kai Nakamura', 'Rails, roads, and where they go. Mostly the going.', 'avatar-8', now() - interval '60 days');
+            ('maya@example.com', crypt('demo', genSalt('bf', 10)), 'maya', 'Maya Okafor', 'Chasing ridgelines and early light. Usually somewhere above the treeline.', 'avatar-1', now() - interval '60 days'),
+            ('theo@example.com', crypt('demo', genSalt('bf', 10)), 'theo', 'Theo Lindqvist', 'Architect by day. Bridges, towers and long shadows by night.', 'avatar-2', now() - interval '60 days'),
+            ('priya@example.com', crypt('demo', genSalt('bf', 10)), 'priya', 'Priya Raman', 'Coffee first. Then photos of coffee. Then more coffee.', 'avatar-3', now() - interval '60 days'),
+            ('jonas@example.com', crypt('demo', genSalt('bf', 10)), 'jonas', 'Jonas Weber', 'Salt air, grey water, and lighthouses I haven''t met yet.', 'avatar-4', now() - interval '60 days'),
+            ('lena@example.com', crypt('demo', genSalt('bf', 10)), 'lena', 'Lena Park', 'Shooting on old cameras. Collector of records and small objects.', 'avatar-5', now() - interval '60 days'),
+            ('sam@example.com', crypt('demo', genSalt('bf', 10)), 'sam', 'Sam Rivera', 'Macro and petals. The garden is bigger when you get closer.', 'avatar-6', now() - interval '60 days'),
+            ('ada@example.com', crypt('demo', genSalt('bf', 10)), 'ada', 'Ada Mensah', 'Forty countries and counting. Deserts are my favourite colour.', 'avatar-7', now() - interval '60 days'),
+            ('kai@example.com', crypt('demo', genSalt('bf', 10)), 'kai', 'Kai Nakamura', 'Rails, roads, and where they go. Mostly the going.', 'avatar-8', now() - interval '60 days');
 
 insert into follows (followerId, followeeId, createdAt)
      select a.id, b.id, now() - interval '30 days' + (random() * interval '10 days')
