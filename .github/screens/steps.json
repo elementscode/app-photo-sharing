@@ -1,0 +1,25 @@
+{
+  "base": "http://localhost:4148",
+  "out": "/Users/cmather/elements/projects/demos/_shots/photo-sharing",
+  "debugPort": 9448,
+  "steps": [
+    { "goto": "/signin" },
+    { "wait": 800 },
+    { "type": "input[name=login]", "text": "maya@snapgrove.dev" },
+    { "type": "input[name=password]", "text": "snapgrove" },
+    { "click": "button[type=submit]" },
+    { "wait": 2500 },
+    { "goto": "/" },
+    { "wait": 2500 },
+    { "shot": "feed" },
+    { "goto": "/explore" },
+    { "wait": 2500 },
+    { "shot": "explore" },
+    { "goto": "/p/01a2778a-2248-7bef-b590-703a62077196" },
+    { "wait": 2500 },
+    { "shot": "post" },
+    { "goto": "/u/maya" },
+    { "wait": 2500 },
+    { "shot": "profile" }
+  ]
+}

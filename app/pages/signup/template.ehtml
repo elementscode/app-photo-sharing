@@ -45,8 +45,8 @@ function onSubmit(state: SignupState) {
   },
 )>
   <head>
-    <title>Create an account · snapgrove</title>
-    <meta name="description" content="Create a snapgrove account.">
+    <title>Create an account · Photo Sharing</title>
+    <meta name="description" content="Create a Photo Sharing account.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>
@@ -61,7 +61,7 @@ function onSubmit(state: SignupState) {
 
       <main class="auth-panel">
         <div class="auth-card stack is-lg">
-          <div class="auth-brand"><Logo size={32}/> snapgrove</div>
+          <div class="auth-brand"><Logo size={32}/> Photo Sharing</div>
 
           <form class="stack" onsubmit={() => onSubmit(state)}>
             <h1 class="text-2xl">Create your account</h1>

@@ -62,8 +62,8 @@ function followLabel(profile: Profile): string {
   posts: Post[],
 ) oninit={() => stats.on("notify", (s) => applyStats(posts, s))}>
   <head>
-    <title>{profile.name} (@{profile.handle}) · snapgrove</title>
-    <meta name="description" content={profile.bio || `Photos by ${profile.name} on snapgrove.`}>
+    <title>{profile.name} (@{profile.handle}) · Photo Sharing</title>
+    <meta name="description" content={profile.bio || `Photos by ${profile.name} on Photo Sharing.`}>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

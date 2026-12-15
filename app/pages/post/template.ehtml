@@ -105,8 +105,8 @@ function onDeleteConfirm(post: Post) {
   private draft: Draft = { body: "" },
 ) oninit={() => stats.on("notify", (s) => applyStats([post, ...more], s))}>
   <head>
-    <title>{post.caption ? `${post.handle}: ${post.caption}` : `Photo by ${post.handle}`} · snapgrove</title>
-    <meta name="description" content={post.caption || `A photo by ${post.handle} on snapgrove.`}>
+    <title>{post.caption ? `${post.handle}: ${post.caption}` : `Photo by ${post.handle}`} · Photo Sharing</title>
+    <meta name="description" content={post.caption || `A photo by ${post.handle} on Photo Sharing.`}>
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

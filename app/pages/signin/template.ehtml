@@ -49,8 +49,8 @@ function onDemoClick(form: SigninForm, account: DemoAccount) {
   private form: SigninForm = { login: "", password: "", error: "", busy: false },
 )>
   <head>
-    <title>Sign in · snapgrove</title>
-    <meta name="description" content="Sign in to snapgrove, a place to share photos with people you follow.">
+    <title>Sign in · Photo Sharing</title>
+    <meta name="description" content="Sign in to Photo Sharing, a place to share photos with people you follow.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>
@@ -65,7 +65,7 @@ function onDemoClick(form: SigninForm, account: DemoAccount) {
 
       <main class="auth-panel">
         <div class="auth-card stack is-lg">
-          <div class="auth-brand"><Logo size={32}/> snapgrove</div>
+          <div class="auth-brand"><Logo size={32}/> Photo Sharing</div>
 
           <form class="stack" onsubmit={() => onSubmit(form)}>
             <h1 class="text-2xl">Welcome back</h1>

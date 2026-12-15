@@ -25,8 +25,8 @@ export interface Person extends AvatarUser {
   people: Person[],
 ) oninit={() => stats.on("notify", (s) => applyStats(posts, s))}>
   <head>
-    <title>Explore · snapgrove</title>
-    <meta name="description" content="Popular recent photos on snapgrove.">
+    <title>Explore · Photo Sharing</title>
+    <meta name="description" content="Popular recent photos on Photo Sharing.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

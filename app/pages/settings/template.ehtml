@@ -39,8 +39,8 @@ function onSubmit(me: Me, state: Settings) {
   private state: Settings = { form: { name: me.name, bio }, error: "", busy: false },
 )>
   <head>
-    <title>Edit profile · snapgrove</title>
-    <meta name="description" content="Edit your snapgrove profile.">
+    <title>Edit profile · Photo Sharing</title>
+    <meta name="description" content="Edit your Photo Sharing profile.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

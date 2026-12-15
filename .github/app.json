@@ -1,0 +1,86 @@
+{
+  "app": "snapgrove",
+  "slug": "photo-sharing",
+  "name": "Photo Sharing",
+  "kind": "photo sharing app",
+  "lede": "An open source photo sharing app for a community of photographers, with profiles, a home feed, likes and comments, and notifications. You customize the photo sharing app with your AI agent as your community's needs change.",
+  "features": [
+    {
+      "title": "Home feed",
+      "text": "The home feed shows the newest photos from the people a member follows and from the member. More photos load as the member scrolls."
+    },
+    {
+      "title": "Profiles",
+      "text": "Each member has a profile page with a photo, a bio, a grid of posts, and counts of posts, followers and following. A member edits the profile photo, name and bio."
+    },
+    {
+      "title": "Follows",
+      "text": "A member follows and unfollows other members from their profile pages."
+    },
+    {
+      "title": "Likes and comments",
+      "text": "A member likes a photo and writes comments on it. The like and comment counts change on the screens of everyone looking at the photo."
+    },
+    {
+      "title": "Notifications",
+      "text": "A bell in the header shows the number of unread notifications for new followers, likes and comments. The notifications page lists each one with the photo it is about."
+    },
+    {
+      "title": "Photo uploads",
+      "text": "A member uploads a JPEG, PNG, GIF or WebP photo of up to 8 MB with a caption. The explore page shows the most liked and commented photos from the last two weeks."
+    }
+  ],
+  "shots": [
+    {
+      "key": "feed",
+      "label": "Home feed",
+      "text": "The photos from the people a member follows, newest first, each with its likes and comments."
+    },
+    {
+      "key": "explore",
+      "label": "Explore",
+      "text": "The most liked and commented photos from the last two weeks, with a row of members to visit."
+    },
+    {
+      "key": "post",
+      "label": "Photo",
+      "text": "One photo with its comment thread, its like button, a comment box and more photos from the same member."
+    },
+    {
+      "key": "profile",
+      "label": "Profile",
+      "text": "A member's photo, bio, counts of posts, followers and following, and a grid of their photos."
+    }
+  ],
+  "requests": [
+    "Let members add several photos to one post and swipe between them.",
+    "Add a direct message page where two members can send each other text and photos.",
+    "Let a member save photos to private collections and show the collections on their profile."
+  ],
+  "parts": [
+    {
+      "title": "Live tables",
+      "text": "The home feed, the explore page, the profile grids, the comment thread and the notifications list load rows from the database and update when rows change."
+    },
+    {
+      "title": "Channels",
+      "text": "The like and comment counts on a photo change on every open screen showing that photo."
+    },
+    {
+      "title": "Sign-in and sessions",
+      "text": "Members sign in with an email address or a username, create an account on the sign-up page, and sign out from their profile page."
+    },
+    {
+      "title": "RPC functions",
+      "text": "The browser calls server functions directly to like a photo, follow a member, publish a post and delete a post."
+    },
+    {
+      "title": "File uploads",
+      "text": "Photos and profile pictures upload as files, and the server checks the type and size of each one."
+    },
+    {
+      "title": "Migrations",
+      "text": "SQL files define the tables and the sample members and photos, and the build applies each file."
+    }
+  ]
+}

@@ -29,8 +29,8 @@ function onSentinelInsert(el: Element, posts: LiveView<FeedPost>) {
   stats: Listener<PostStats>,
 ) oninit={() => stats.on("notify", (s) => applyStats(posts, s))}>
   <head>
-    <title>snapgrove</title>
-    <meta name="description" content="Your snapgrove feed.">
+    <title>Photo Sharing</title>
+    <meta name="description" content="Your Photo Sharing feed.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

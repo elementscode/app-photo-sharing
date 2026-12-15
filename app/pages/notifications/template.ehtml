@@ -84,8 +84,8 @@ function onNoteInsert(notes: LiveView<Note>, timer: { id: number }) {
   private timer: { id: number } = { id: 0 },
 )>
   <head>
-    <title>Notifications · snapgrove</title>
-    <meta name="description" content="Your snapgrove notifications.">
+    <title>Notifications · Photo Sharing</title>
+    <meta name="description" content="Your Photo Sharing notifications.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

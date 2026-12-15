@@ -42,8 +42,8 @@ function onSubmit(state: Compose) {
   private state: Compose = { form: { caption: "" }, error: "", busy: false },
 )>
   <head>
-    <title>New post · snapgrove</title>
-    <meta name="description" content="Share a photo on snapgrove.">
+    <title>New post · Photo Sharing</title>
+    <meta name="description" content="Share a photo on Photo Sharing.">
     <link rel="icon" type="image/svg+xml" href={favicon} />
   </head>
   <body>

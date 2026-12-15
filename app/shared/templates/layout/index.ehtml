@@ -16,9 +16,8 @@ function badge(n: number): string {
 
 <Logo (size: number = 26)>
   <svg class="layout-mark" width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
-    <rect x="2" y="2" width="28" height="28" rx="9" fill="currentColor"/>
-    <circle cx="16" cy="17" r="6.5" fill="none" stroke="#fff" stroke-width="2.6"/>
-    <path d="M16 10.5c0-3 1.8-5 5-5.5-.2 3.1-2 5-5 5.5z" fill="#fff"/>
+    <rect width="32" height="32" rx="6" fill="currentColor"/>
+    <path d="M12.7 8.8 L20.1 16 L12.7 23.2" stroke="#fff" stroke-width="4.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   </svg>
 </Logo>
 
@@ -27,7 +26,7 @@ function badge(n: number): string {
     <div class="layout-bar">
       <a class="layout-brand" href="/">
         <Logo/>
-        <span class="layout-brand-name">snapgrove</span>
+        <span class="layout-brand-name">Photo Sharing</span>
       </a>
 
       <nav class="layout-nav" aria-label="main">
